@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urna Eletrônica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CABEÇALHO COM MENU DE 3 ITEM -->
+ <header>
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#funcionamento">Funcionamento</a></li>
+            <li><a href="#cadastro">Cadastro</a></li>
+        </ul>
+    </nav>
+ </header>
+
+ <!-- IMAGEM PARALLAX -->
+  <div class="parallax">
+    <h1>Urna Eletrônica</h1>
+  </div>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+   <main>
+    <section>
+        <h2>O que é a Urna Eletrônica</h2>
+        <p>
+            A urna eletrônica é um microcomputador de uso específico para eleições, desenvolvido para registrar votos de forma segura e rápida [citation:15] 
+        </p>
+    </section>
+
+    <article id="Funcionamento">
+        <h2>Como funciona</h2>
+        <p>
+            A urna possui dois terminais: o do mesário, que identifica e habilita o eleitor, e o do eleitor, onde o voto é digitado [citation:8] [citation:15]
+        </p>
+        <p>
+            Os votos são armazenados em dispopsitivos interno e em pendrive, sem conexão com a internet [citation:1].
+        </p>        
+    </article>
+
+    <!-- FORMULARIO DE CADASTRO -->
+<section id="cadastro">
+    <h2>Cadastro de Candidato</h2>
+    <form id="form-candidato">
+        <div class="campo">
+            <label for="nome">Nome do Candidato</label>
+            <input type="text" id="nome" name="nome" required placeholder="Digite o nome">
+        </div>
+
+        <div class="campo">
+            <label for="numero">Número</label>
+            <input type="text" id="numero" required placeholder="Ex: 22" maxlength="5">
+        </div>
+
+        <button type="submit" id="btn-confirmar">Confirmar</button>
+    </form>
+    <p id="mensagem"></p>
+ </section>
+</main>
+
+<script src="script.js"></script>
+
+   
+    
+</body>
+</html>
