@@ -1,18 +1,17 @@
-// Substitua pelas suas credenciais do Supabase
-const SUPABASE_URL = 'https://SEU_PROJETO.supabase.co';
-const SUPABASE_ANON_KEY = 'SUA_CHAVE_ANONIMA';
+// Configuração do Supabase
+const SUPABASE_URL = 'https://jmxtodoxnwoebsjttuld.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_YDupmBrVEm6i00kIkodNqA_gfNxOKq_';
 
-// Inicializar cliente Supabase (via CDN, ver instruções abaixo)
+// Inicializa o cliente
 const { createClient } = supabase;
 const supabaseClient = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
-// Capturar formulário
 const form = document.getElementById('form-candidato');
 const mensagem = document.getElementById('mensagem');
 const botao = document.getElementById('btn-confirmar');
 
 form.addEventListener('submit', async (evento) => {
-  evento.preventDefault(); // impedir recarregamento da página
+  evento.preventDefault();
 
   const nome = document.getElementById('nome').value.trim();
   const numero = document.getElementById('numero').value.trim();
@@ -39,7 +38,7 @@ form.addEventListener('submit', async (evento) => {
     form.reset();
   } catch (erro) {
     console.error(erro);
-    mensagem.textContent = 'Erro ao cadastrar. Tente novamente.';
+    mensagem.textContent = 'Erro ao cadastrar. Verifique o console.';
     mensagem.style.color = 'red';
   } finally {
     botao.disabled = false;
